@@ -1,0 +1,47 @@
+.transactionWrapper {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.transactionWrapper h1 {
+  text-transform: uppercase;
+  font-weight: 600;
+  margin-bottom: px;
+}
+
+.transactionWrapper form {
+  box-shadow: 1px 1px 10px #6262ff88;
+  padding: 20px;
+}
+
+.transactionWrapper .btnWrapper {
+  display: block;
+  text-align: center;
+  margin-bottom: 0;
+}
+
+.transactionWrapper .submitBtn {
+  padding: 5px 10px;
+  font-size: 24px;
+  cursor: pointer;
+  background-color: rgb(98, 98, 255);
+  color: white;
+  border: 0;
+  border-radius: 4px;
+  letter-spacing: 1px;
+}
+
+.transactionWrapper div {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+}
+
+.transactionWrapper input,
+.transactionWrapper select {
+  font-size: 20px;
+  padding: 5px 10px;
+}

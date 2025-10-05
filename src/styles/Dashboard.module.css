@@ -1,0 +1,74 @@
+.dashboardContainer {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin-top: 30px;
+}
+
+.dashboardContainer > div {
+  padding: 10px;
+  box-shadow: 1px 1px 10px #6262ff6a;
+  border-radius: 5px;
+}
+
+.addTransBtn {
+  padding: 5px 10px;
+  font-size: 24px;
+  cursor: pointer;
+  background-color: rgb(98, 98, 255);
+  color: white;
+  border: 0;
+  border-radius: 4px;
+  letter-spacing: 1px;
+}
+
+.noTransHeading {
+  font-size: 24px;
+}
+
+.transListContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  row-gap: 10px;
+  padding: 20px;
+}
+
+.transactionTable {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #ffffff;
+  border: 1px solid #e0e0e0;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.transactionTable thead {
+  background-color: #f5f7fa;
+  color: #333;
+  text-align: left;
+  font-size: 0.95rem;
+}
+
+.transactionTable th,
+.transactionTable td {
+  padding: 12px 16px;
+  border-bottom: 1px solid #c6c3c3;
+}
+
+.transactionTable tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.transactionTable td {
+  font-size: 0.95rem;
+  color: #444;
+}
+
+.transactionTable th {
+  font-weight: 600;
+  text-transform: capitalize;
+}
